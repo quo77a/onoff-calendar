@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>간호사 3교대 달력 1분 자동 세팅 가이드 (D/E/N 패턴 반복 · 위젯 · 가족 공유)</title>
+  <meta name="description" content="간호사·병원·제조 3교대 근무표를 매달 손으로 입력하지 않고, D/E/N·오프 패턴 한 번만 넣어 5년 치 근무표와 홈 화면 위젯, 가족용 캘린더(.ics)까지 자동 세팅하는 방법입니다.">
+  <link rel="canonical" href="https://quo77a.github.io/onoff-calendar/guides/ko/nurse-3shift-calendar-setup.html">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "3교대 근무표에 D/E/N 일수가 매번 다른데도 넣을 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "가능합니다. 구간마다 1일부터 90일까지 자유롭게 지정해 이어 붙이면 마지막 구간 다음 날부터 자동으로 다시 반복됩니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "갑자기 대근이나 연차가 생기면 패턴이 깨지지 않나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "패턴은 그대로 유지됩니다. 달력에서 해당 날짜만 눌러 휴가나 변경된 근무로 바꾸면 그날만 예외로 표시됩니다."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="../../ko.html">도움말</a>
+      <a href="shift-work-calendar.html">교대근무 기본 가이드</a>
+      <a href="../../ko.html#privacy">개인정보처리방침</a>
+      <a href="../../">English</a>
+    </nav>
+    <h1>간호사 3교대 달력 1분 자동 세팅 가이드 (D/E/N 패턴 반복)</h1>
+    <p>3교대 근무를 하다 보면 매달 새 듀티표가 나올 때마다 일반 캘린더에 하루씩 D, E, N, OFF를 적느라 시간을 쓰게 됩니다. <strong>OnOff</strong>는 돌아가는 근무 구간을 한 번만 등록하면 앞으로 5년 치 근무일과 휴무일을 달력에 자동으로 표시해 주는 교대근무 전용 앱입니다.</p>
+
+    <h2>1. 내 듀티표를 '구간 단위'로 정리하기</h2>
+    <p>반복되는 교대 순서를 연속 구간으로 묶어 보면 등록이 1분 안에 끝납니다.</p>
+    <ul>
+      <li><strong>기본 3교대 예시:</strong> 낮(D) 2일 · 저녁(E) 2일 · 밤(N) 2일 · 휴무(OFF) 2일</li>
+      <li><strong>야간 집중 예시:</strong> 밤(N) 3일 · 휴무(OFF) 2일 · 낮(D) 2일 · 저녁(E) 2일 · 휴무(OFF) 1일</li>
+      <li><strong>격주 교대 예시:</strong> 낮(D) 5일 · 휴무 2일 · 밤(N) 5일 · 휴무 2일</li>
+    </ul>
+
+    <h2>2. OnOff에서 1분 만에 세팅하는 순서</h2>
+    <ol>
+      <li>자주 쓰는 패턴 템플릿을 고르거나 낮·저녁·밤·휴무 구간을 순서대로 직접 추가합니다.</li>
+      <li>첫 번째 구간이 시작된 날짜를 선택합니다(이미 지난 날짜여도 괜찮습니다).</li>
+      <li>저장 전 미리 보기 달력에서 향후 4주 배치가 실제 듀티표와 일치하는지 확인합니다.</li>
+    </ol>
+
+    <h2>3. 대근·연차·수동 변경은 그날만 덮어쓰기</h2>
+    <p>근무표를 쓰다 보면 원티드나 대근으로 하루 이틀만 바뀌는 일이 잦습니다. 이때 전체 패턴을 다시 만들 필요 없이 달력에서 해당 날짜를 탭해 휴가나 다른 근무로 변경하세요. 나중에 다시 "원래 패턴으로"를 누르면 즉시 복구됩니다.</p>
+
+    <h2>4. 홈 화면 위젯과 가족 공유(.ics)</h2>
+    <ul>
+      <li><strong>홈 화면 위젯:</strong> 앱을 열지 않아도 오늘 근무와 다가오는 교대 전환일을 바로 확인할 수 있습니다.</li>
+      <li><strong>가족 일정 함께 보기:</strong> 배우자나 가족의 교대 패턴을 함께 등록하거나 2년 치 근무표를 <code>.ics</code> 캘린더 파일로 내보내 Apple 캘린더에 한 번에 추가할 수 있습니다.</li>
+      <li><strong>권한 요청 없음:</strong> 회원가입, 광고, 위치·연락처 권한 요청 없이 바로 시작할 수 있습니다.</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <p><strong>Q. 캘린더 앱에 따로 알림을 달아야 하나요?</strong><br>홈 화면 위젯에 오늘 근무와 다음 교대일까지의 일수가 자동 표시되므로 별도 반복 일정을 여러 개 만들 필요가 없습니다.</p>
+    <p><strong>Q. 가격은 어디에서 확인하나요?</strong><br>정확한 구매 조건과 금액은 아래 App Store 공식 페이지에서 확인하실 수 있습니다.</p>
+
+    <p><a href="https://apps.apple.com/kr/app/id6829109063?pt=125030371&amp;ct=guide-onoff-shift-1230"><strong>App Store에서 OnOff 열기</strong></a></p>
+  </main>
+</body>
+</html>
